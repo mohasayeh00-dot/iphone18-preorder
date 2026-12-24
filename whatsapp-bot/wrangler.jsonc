@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mega-mobile-whatsapp-bot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-23",
+  "observability": { "enabled": true, "traces": { "enabled": true } },
+  "durable_objects": {
+    "bindings": [{ "name": "CONVERSATIONS", "class_name": "Conversation" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Conversation"] }],
+  // Set with: npx wrangler secret put <NAME>
+  "secrets": {
+    "required": [
+      "ANTHROPIC_API_KEY",
+      "WHATSAPP_TOKEN",
+      "WHATSAPP_APP_SECRET",
+      "WHATSAPP_VERIFY_TOKEN"
+    ]
+  },
+  "vars": {
+    "CLAUDE_MODEL": "claude-opus-5-6",
+    "GRAPH_VERSION": "v26.0",
+    // From the WhatsApp > API Setup page in the Meta app (an ID, not the phone number).
+    "PHONE_NUMBER_ID": "",
+    // Staff WhatsApp number in international form without "+", e.g. 2189XXXXXXXX.
+    // Left empty, the bot asks customers to call the shop instead of handing them over.
+    "STAFF_PHONE": "",
+    // Approved template with one body variable. Needed to reach staff outside
+    // WhatsApp's 24-hour window; left empty, alerts go out as plain text.
+    "STAFF_TEMPLATE": "",
+    "STAFF_TEMPLATE_LANG": "ar"
+  }
+}
