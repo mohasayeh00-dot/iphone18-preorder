@@ -19,7 +19,7 @@ npx wrangler secret put STATS_PASSWORD   # كلمة سر طويلة لصفحة �
 npm run deploy
 ```
 
-لو طلب منك `secret put` ينشئ الـ Worker، وافق. بعد النشر يطلع لك رابط المتجر، وصفحة الزيارات على نفس الرابط وبعده `/stats`.
+المتجر منشور على https://store.mega-mobile.workers.dev وصفحة الزيارات على نفس الرابط وبعده `/stats`.
 
 ## تعديل الأسعار
 
