@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "if [ -x /opt/pw-browsers/chromium ]; then set -- --executable-path /opt/pw-browsers/chromium --no-sandbox; else set -- --browser chromium; fi; exec npx -y @playwright/mcp@0.0.88 --isolated --headless \"$@\""
+      ]
+    }
+  }
+}
