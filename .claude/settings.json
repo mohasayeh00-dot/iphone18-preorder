@@ -1,4 +1,8 @@
 {
+  "env": {
+    "DO_NOT_TRACK": "1",
+    "CLAUDE_MEM_AUTO_UPDATE": "false"
+  },
   "enabledPlugins": {
     "mattpocock-skills@mattpocock": true,
     "superpowers@superpowers-dev": true,
@@ -7,7 +11,9 @@
     "humanizer@humanizer": true,
     "last30days@last30days-skill": true,
     "claude-seo@agricidaniel-claude-seo": true,
-    "claude-mem@thedotmack": true
+    "claude-mem@thedotmack": true,
+    "taste-skill@taste-skill": true,
+    "hyperframes@hyperframes": true
   },
   "extraKnownMarketplaces": {
     "mattpocock": {
@@ -51,10 +57,22 @@
         "source": "git",
         "url": "https://github.com/thedotmack/claude-mem.git"
       }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/Leonxlnx/taste-skill.git"
+      }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "sparsePaths": [
+          ".claude-plugin",
+          "skills"
+        ]
+      }
     }
-  },
-  "env": {
-    "DO_NOT_TRACK": "1",
-    "CLAUDE_MEM_AUTO_UPDATE": "false"
   }
 }
