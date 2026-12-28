@@ -1,0 +1,60 @@
+{
+  "enabledPlugins": {
+    "mattpocock-skills@mattpocock": true,
+    "superpowers@superpowers-dev": true,
+    "document-skills@anthropic-agent-skills": true,
+    "example-skills@anthropic-agent-skills": true,
+    "humanizer@humanizer": true,
+    "last30days@last30days-skill": true,
+    "claude-seo@agricidaniel-claude-seo": true,
+    "claude-mem@thedotmack": true
+  },
+  "extraKnownMarketplaces": {
+    "mattpocock": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/mattpocock/skills.git"
+      }
+    },
+    "superpowers-dev": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/obra/superpowers.git"
+      }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/anthropics/skills.git"
+      }
+    },
+    "humanizer": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/blader/humanizer.git"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/mvanhorn/last30days-skill.git"
+      }
+    },
+    "agricidaniel-claude-seo": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/AgriciDaniel/claude-seo.git"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/thedotmack/claude-mem.git"
+      }
+    }
+  },
+  "env": {
+    "DO_NOT_TRACK": "1",
+    "CLAUDE_MEM_AUTO_UPDATE": "false"
+  }
+}
